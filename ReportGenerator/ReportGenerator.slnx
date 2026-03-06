@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../ConsoleReport/ConsoleReport.csproj" Id="4d3621eb-ecd3-43b3-a88c-58b97f402d27" />
+  <Project Path="ReportGenerator.csproj" />
+</Solution>
