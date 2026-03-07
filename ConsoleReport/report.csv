@@ -1,4 +1,10 @@
+﻿Relatório de Pessoas
+
+Lista de pessoas cadastradas no sistema
+
 Nome;Idade;Cidade
 Alice;30;São Paulo
 Roberto;25;Salvador
 Carlos;35;Rio de Janeiro
+
+Total de pessoas: 3

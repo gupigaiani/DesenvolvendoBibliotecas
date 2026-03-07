@@ -23,5 +23,10 @@ List<Dictionary<string, string>> data = new()
 };
 
 ReporterGenerator reporterGenerator = new ReporterGenerator(data);
+
+reporterGenerator.Title = "Relatório de Pessoas";
+reporterGenerator.HeadLine = "Lista de pessoas cadastradas no sistema";
+reporterGenerator.FooterLine = "Total de pessoas: " + data.Count;
+
 string caminhoArquivo = reporterGenerator.GenerateReport();
 Console.WriteLine($"O arquivo foi salvo em: " + caminhoArquivo);
